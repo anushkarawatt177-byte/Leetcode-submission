@@ -9,6 +9,7 @@
 | [2256-minimum-average-difference](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2301-match-substring-after-replacement) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -41,6 +42,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1202-smallest-string-with-swaps) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -79,6 +81,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -87,4 +90,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2301-match-substring-after-replacement) |
+## Math
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
