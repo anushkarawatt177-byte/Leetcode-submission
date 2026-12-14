@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1202-smallest-string-with-swaps) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2295-replace-elements-in-an-array) |
@@ -77,6 +78,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Greedy
 |  |
 | ------- |
@@ -94,4 +96,8 @@
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
