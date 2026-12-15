@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2256-minimum-average-difference) |
@@ -30,11 +31,13 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
@@ -99,5 +102,6 @@
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
