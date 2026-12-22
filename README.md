@@ -23,6 +23,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -31,6 +32,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3983-subsequence-after-one-replacement) |
@@ -53,6 +55,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1202-smallest-string-with-swaps) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
@@ -98,6 +101,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
@@ -129,4 +133,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2104-sum-of-subarray-ranges) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
