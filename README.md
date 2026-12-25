@@ -41,12 +41,14 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
@@ -119,6 +121,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
@@ -145,4 +148,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
