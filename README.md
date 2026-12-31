@@ -91,6 +91,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Eulerian Circuit
