@@ -51,6 +51,7 @@
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
@@ -58,6 +59,7 @@
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
@@ -91,6 +93,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -173,9 +176,14 @@
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bitmask
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
