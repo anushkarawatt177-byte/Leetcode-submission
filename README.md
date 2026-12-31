@@ -16,6 +16,7 @@
 | [2301-match-substring-after-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2301-match-substring-after-replacement) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3842-toggle-light-bulbs) |
@@ -30,6 +31,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3842-toggle-light-bulbs](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
@@ -61,6 +63,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Union-Find
 |  |
 | ------- |
@@ -147,6 +150,7 @@
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Enumeration
 |  |
 | ------- |
@@ -173,6 +177,7 @@
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/0672-bulb-switcher-ii) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Topological Sort
 |  |
 | ------- |
