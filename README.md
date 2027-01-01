@@ -191,4 +191,12 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anushkarawatt177-byte/Leetcode-submission/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
